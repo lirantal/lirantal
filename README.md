@@ -33,6 +33,23 @@
 
 <h3 align="center">Software Engineer · Web Security Activist · Author</h3>
 <p align="center">
+
+<a href="https://gitranks.com/profile/lirantal">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://gitranks.com/badge/user/lirantal/rank.svg?theme=dark">
+    <img src="https://gitranks.com/badge/user/lirantal/rank.svg?theme=light" alt="lirantal on GitRanks: stars rank #1,197 · top 0.1%">
+  </picture>
+</a>
+
+<a href="https://gitranks.com/profile/lirantal/country">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://gitranks.com/badge/user/lirantal/rank.svg?scope=country&amp;theme=dark">
+    <img src="https://gitranks.com/badge/user/lirantal/rank.svg?scope=country&amp;theme=light" alt="lirantal on GitRanks: stars rank #6 in Israel · top 0.5%">
+  </picture>
+</a>
+
+<br/>
+  
   <a href="https://lirantal.com/blog/celebrating-community-my-journey-to-receiving-the-github-stars-2023-award">
     <img src="https://img.shields.io/badge/GitHub%20Star-%E2%98%85-yellow">
   </a>
@@ -83,45 +100,9 @@ Awarded:
 * [Node.js Security Blog](https://www.nodejs-security.com/blog)
 * [Liran's articles on the Snyk blog](https://snyk.io/contributors/liran-tal/)
 
-## Published Author
-
-<table align="center">
-  <tr>
-    <td align="center">
-      <a href="https://leanpub.com/essential-nodejs-security">
-          <img src="https://d2sofvawe08yqg.cloudfront.net/essential-nodejs-security/s_hero2x?1673556658" width="120px;" alt="Essential Node.js Security" />
-          <br />
-          <sub><b>Essential Node.js Security</b></sub>
-      </a>
-      <br />
-      <sub>Liran Tal</sub>
-    </td>
-    <td align="center">
-      <a href="https://leanpub.com/web-security-learning-http-security-headers">
-          <img src="https://d2sofvawe08yqg.cloudfront.net/web-security-learning-http-security-headers/s_hero2x?1673559565" width="120px;" alt="Web Security: Learning HTTP Security Headers" />
-          <br />
-          <sub><b>Web Security: Learning HTTP Security Headers</b></sub>
-      </a>
-      <br />
-      <sub>Liran Tal</sub>
-    </td>
-    <td align="center">
-      <a href="https://www.oreilly.com/library/view/serverless-security/9781492082538/">
-          <img src="https://learning.oreilly.com/library/cover/9781492082538/250w/" width="120px;" alt="O'Reilly Serverless Security" />
-          <br />
-          <sub><b>O'Reilly Serverless Security</b></sub>
-      </a>
-      <br />
-      <sub>Guy Podjarny, Liran Tal</sub>
-    </td>
-    <td align="center">
-      <a href="https://go.snyk.io/SoOSS-Report-2019.html">
-          <img src="https://raw.githubusercontent.com/lirantal/lirantal/master/state-of-open-source-security-report-2019-cover.png" width="120px;" alt="State of Open Source Security 2019" />
-          <br />
-          <sub><b>Snyk's State of Open Source Security 2019</b></sub>
-      </a>
-      <br />
-      <sub>Liran Tal</sub>
-    </td>
-  </tr>
-</table>
+  <a href="https://gitranks.com/profile/lirantal">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://gitranks.com/badge/user/lirantal/profile-card.svg?theme=dark">
+      <img src="https://gitranks.com/badge/user/lirantal/profile-card.svg?theme=light" alt="lirantal on GitRanks: profile">
+    </picture>
+  </a>
