@@ -4,19 +4,24 @@
 
 I research AI agent security and the software supply chain, and build open-source tools that help developers protect both. I lead Developer Relations at Snyk.
 
-[Website](https://lirantal.com/) · [Research](https://lirantal.com/research) · [Blog](https://lirantal.com/blog) · [Speaking](https://lirantal.com/speaking)
+<p>
+  <a href="https://lirantal.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile/buttons/website-dark.png"><img src="./assets/profile/buttons/website-light.png" alt="Website" height="46"></picture></a>
+  <a href="https://lirantal.com/research"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile/buttons/research-dark.png"><img src="./assets/profile/buttons/research-light.png" alt="Research" height="46"></picture></a>
+  <a href="https://lirantal.com/blog"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile/buttons/blog-dark.png"><img src="./assets/profile/buttons/blog-light.png" alt="Blog" height="46"></picture></a>
+  <a href="https://lirantal.com/speaking"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile/buttons/speaking-dark.png"><img src="./assets/profile/buttons/speaking-light.png" alt="Speaking" height="46"></picture></a>
+</p>
 
 ## Open source in practice
 
 - **4.27 million npm downloads** across five packages I help maintain in the 30 days ending October 16, 2026. The total includes dependency installs. [Download data](https://lirantal.com/open-source/impact)
 - **850 merged pull requests across 193 repositories** outside my own namespace, as of November 6, 2026. That work includes hardening Node.js core and co-leading OWASP NodeGoat. [Ecosystem contributions](https://lirantal.com/open-source/contributions)
 
-| Project | What it helps you do |
-| --- | --- |
-| [lockfile-lint](https://github.com/lirantal/lockfile-lint) | Check that npm and Yarn lockfiles point to trusted registries. |
-| [npq](https://github.com/lirantal/npq) | Review package health and security signals before installing an npm dependency. |
-| [ls-mcp](https://github.com/lirantal/ls-mcp) | See which Model Context Protocol servers are configured across your AI clients. |
-| [Node.js CLI Apps Best Practices](https://github.com/lirantal/nodejs-cli-apps-best-practices) | Build command-line tools that are easier to use, test, and maintain. |
+<p>
+  <a href="https://github.com/lirantal/lockfile-lint"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile/projects/lockfile-lint-dark.png"><img src="./assets/profile/projects/lockfile-lint-light.png" alt="lockfile-lint — Check that npm and Yarn lockfiles point to trusted registries." width="326"></picture></a>
+  <a href="https://github.com/lirantal/npq"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile/projects/npq-dark.png"><img src="./assets/profile/projects/npq-light.png" alt="npq — Review package health and security signals before installing an npm dependency." width="326"></picture></a>
+  <a href="https://github.com/lirantal/ls-mcp"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile/projects/ls-mcp-dark.png"><img src="./assets/profile/projects/ls-mcp-light.png" alt="ls-mcp — See which Model Context Protocol servers are configured across your AI clients." width="326"></picture></a>
+  <a href="https://github.com/lirantal/nodejs-cli-apps-best-practices"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile/projects/nodejs-cli-dark.png"><img src="./assets/profile/projects/nodejs-cli-light.png" alt="Node.js CLI Apps Best Practices — Build command-line tools that are easier to use, test, and maintain." width="326"></picture></a>
+</p>
 
 [Explore more projects and guides](https://lirantal.com/open-source/projects)
 
