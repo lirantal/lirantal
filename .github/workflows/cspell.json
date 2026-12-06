@@ -8,6 +8,9 @@
         "peacenotwar",
         "OWASP",
         "codebases",
-        "slidev"
+        "slidev",
+        "lockfiles",
+        "dockly",
+        "tokenu"
   ]
 }
